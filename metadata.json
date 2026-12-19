@@ -1,0 +1,6 @@
+{
+  "name": "English Level Test — English · Հայերեն",
+  "description": "Interactive CEFR A1–C2 English placement and practice test with built-in Armenian translations, Web Speech audio pronunciation, detailed mistake explanations, and level assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
